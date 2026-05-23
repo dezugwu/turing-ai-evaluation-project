@@ -1,5 +1,9 @@
 # Turing AI Evaluation Project
 
+## 🚀 Live Project Preview
+
+This project demonstrates structured reasoning, evaluation workflows, and fact-checking skills required for AI output assessment roles.
+
 ## Overview
 
 This project demonstrates structured evaluation, comparative analysis, and fact-checking skills aligned with AI output assessment workflows.
